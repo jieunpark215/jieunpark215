@@ -24,24 +24,20 @@
 - 🎓 Gachon University
   - Applied Statistics
   - Computer Science (Double Major)
-- 🔬 Interested in
-  - Large Language Models (LLMs)
-  - Retrieval-Augmented Generation (RAG)
-  - Natural Language Processing (NLP)
-  - Explainable AI (XAI)
-  - Industrial AI
+
 - ✍️ Blog
   - https://velog.io/@parkjieun
  
 ---
 
-# 📂 Research Projects
+# 📂 Projects
 | Project | Description |
 | --- | --- |
 | **[ESG Issue Severity Scoring RAG Pipeline](https://github.com/jieunpark215/esg-rag-severity-scoring)** | News & DART 기반 ESG 이슈 심각도 자동 분석 시스템 |
 | **[Heat Vulnerability & MCLP Optimization](https://github.com/jieunpark215/heat-vulnerability-mclp)** | 폭염 취약지역 분석 및 무더위쉼터 최적 입지 선정 |
 | **[S&P500 Time Series Forecasting](https://github.com/jieunpark215/sp500-time-series-forecasting-and-model-comparison)** | 통계·딥러닝·Foundation Model 기반 시계열 예측 비교 |
 | **[YouTube Comment Sentiment Analysis](https://github.com/jieunpark215/youtube-comment-sentiment-dashboard)** | 한국어 댓글 감성 분석 및 대시보드 구축 |
+| **[Ham-Fit](https://github.com/r3j0/Ham-Fit)** | 국민체력100 데이터 기반 개인 맞춤 운동·습관 형성 서비스|
 
 
 ---
