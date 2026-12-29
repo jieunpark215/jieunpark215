@@ -25,10 +25,6 @@
 - 🎓 Hanyang Women's University
   - Textile & Fashion Design
 
-- 📜 Certification
-  - SQLD
-  - ADsP
-
 ---
 
 # 📂 Projects
